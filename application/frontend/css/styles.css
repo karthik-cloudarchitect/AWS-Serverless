@@ -1,3 +1,41 @@
+/*
+==================================================================================
+Serverless Application - Main Stylesheet
+==================================================================================
+
+This stylesheet provides a modern, responsive design for the serverless application
+frontend. It follows CSS best practices and modern design principles.
+
+Design System:
+- Mobile-first responsive design
+- CSS Grid and Flexbox for layouts
+- CSS Custom Properties for theming
+- BEM methodology for naming conventions
+- Accessibility-first approach
+
+Color Palette:
+- Primary: #007bff (Professional blue)
+- Secondary: #6c757d (Neutral gray)
+- Success: #28a745 (Success green)
+- Warning: #ffc107 (Warning amber)
+- Danger: #dc3545 (Error red)
+
+Typography:
+- Primary Font: -apple-system, BlinkMacSystemFont, "Segoe UI"
+- Font Scale: 1.125 (Major Second)
+- Line Height: 1.5 for optimal readability
+
+Performance Optimizations:
+- Minimal CSS footprint
+- Optimized selectors
+- Hardware acceleration for animations
+- Critical CSS inlining considerations
+
+Browser Support: IE11+, Modern browsers
+Last Updated: $(date +'%Y-%m-%d')
+==================================================================================
+*/
+
 /* Reset and base styles */
 * {
     margin: 0;

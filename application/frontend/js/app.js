@@ -1,3 +1,22 @@
+/**
+ * Serverless Application Frontend - Main JavaScript Module
+ * ========================================================
+ * 
+ * This file contains the main application logic for the serverless
+ * frontend interface. It handles user interactions, API calls, and
+ * DOM manipulation for the item management system.
+ * 
+ * Features:
+ * - CRUD operations for items
+ * - Dynamic UI updates
+ * - Error handling and user feedback
+ * - API integration with AWS services
+ * 
+ * Dependencies: None (Vanilla JavaScript)
+ * Version: 1.2
+ * Last Updated: $(date +'%Y-%m-%d')
+ */
+
 // Configuration
 const API_BASE_URL = 'https://uytve9nmgf.execute-api.ap-southeast-2.amazonaws.com/prod';
 const COGNITO_USER_POOL_ID = 'ap-southeast-2_v8ykEAGwL';

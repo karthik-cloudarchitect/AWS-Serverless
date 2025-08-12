@@ -1,3 +1,25 @@
+"""
+AWS Lambda Function: Create Item Handler
+========================================
+
+This Lambda function handles POST requests to create new items in DynamoDB.
+It automatically generates unique IDs and timestamps for new items.
+
+Features:
+- Input validation and sanitization
+- Automatic UUID generation for unique item IDs
+- Timestamp tracking for creation time
+- Error handling with proper HTTP status codes
+- CORS headers for web application integration
+
+Environment Variables Required:
+- DYNAMODB_TABLE_NAME: Name of the target DynamoDB table
+
+Author: Serverless Team
+Version: 1.0
+Last Updated: $(date +'%Y-%m-%d')
+"""
+
 import json
 import boto3
 import os
