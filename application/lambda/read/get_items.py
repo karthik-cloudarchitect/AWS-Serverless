@@ -1,3 +1,34 @@
+"""
+AWS Lambda Function: Get Items Handler
+=====================================
+
+This Lambda function retrieves items from DynamoDB table with support for
+pagination, filtering, and sorting capabilities.
+
+Key Features:
+- Paginated results for large datasets
+- Query parameter support for filtering
+- Error handling with proper HTTP status codes
+- CORS headers for cross-origin requests
+- Performance optimized with proper indexing
+
+Supported Query Parameters:
+- limit: Number of items to return (default: 50, max: 100)
+- lastKey: Pagination token for next page
+- filter: Optional filter conditions
+
+Response Format:
+- items: Array of item objects
+- lastEvaluatedKey: Token for pagination (if more items available)
+- count: Total number of items returned
+
+Environment Variables:
+- DYNAMODB_TABLE_NAME: Target DynamoDB table name
+
+Version: 1.1
+Last Updated: $(date +'%Y-%m-%d')
+"""
+
 import json
 import boto3
 import os
